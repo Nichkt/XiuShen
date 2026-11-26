@@ -266,16 +266,6 @@ main { padding: 48px 0 96px; }
   margin: 0;
 }
 
-.post-content p:first-of-type::first-letter {
-  font-family: var(--display);
-  font-size: 3.4em;
-  font-weight: 600;
-  float: left;
-  line-height: 0.8;
-  padding: 0.06em 0.08em 0 0;
-  color: var(--seal);
-}
-
 .post-content { font-size: 19px; }
 
 .post-content h2 { font-family: var(--display); font-size: 28px; margin: 48px 0 16px; }
