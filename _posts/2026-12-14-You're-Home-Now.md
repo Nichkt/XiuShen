@@ -21,9 +21,13 @@ It's hard to look at stories of other kids that made it. Their doctors noticed s
 
 We haven't gotten any diagnosis. just tests and results but no reasons. A small placenta. A hypercoiled umbilical cord. nothing that they caught. nothing that suggested you wouldn't have been able to live a good, normal, healthy life. mothers have those afflictions all the time and so rarely do kids die because of them. Why did it have to be you? it just seems so preventable. It really didn't have to be you. 
 
+
 I hoped you would have been a good boy. 
+
 I hope in our next life we can really meet and i can see you and i can hold you.
+
 I hope there is a next life for us so we can live out these expectations and dreams that we had with you. 
+
 
 I don't want other people telling me to move on and have other children. 
 We wanted you.
